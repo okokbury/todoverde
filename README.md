@@ -17,6 +17,6 @@ o acesso aos dados é protegido por RLS: cada usuário só vê as próprias linh
 
 O esquema está em `supabase/migrations/`.
 
-## Publicar (Cloudflare Pages)
+## Publicar (Cloudflare Workers)
 
-Build: `npm run build` · Pasta de saída: `dist`.
+Worker `todoverde` ligado a este repositório. Build: `npm run build` · Deploy: `npx wrangler deploy` (lê o `wrangler.jsonc`).

@@ -1,0 +1,9 @@
+{
+  // Static SPA on Workers Static Assets: no Worker code, no bindings.
+  "name": "todoverde",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
