@@ -6,6 +6,7 @@ import Plantas from './telas/Plantas'
 import Planta from './telas/Planta'
 import Registrar from './telas/Registrar'
 import Mais from './telas/Mais'
+import Chat from './telas/Chat'
 
 const I = {
   inicio: <path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" />,
@@ -48,7 +49,7 @@ export default function App() {
   if (aba === 'plantas') tela = <Plantas fase={rota.q.fase} />
   else if (aba === 'planta') tela = <Planta id={id} />
   else if (aba === 'registrar') tela = <Registrar plantaId={rota.q.planta} />
-  else if (aba === 'chat') tela = <div className="vazio"><h1>Chat IA</h1><p>O chat com o especialista (Gemini gratuito) chega na Fase 2.</p></div>
+  else if (aba === 'chat') tela = <Chat conversaId={id} plantaId={rota.q.planta} />
   else if (aba === 'mais') tela = <Mais secao={id} />
   else tela = <Inicio />
 

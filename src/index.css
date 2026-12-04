@@ -97,3 +97,22 @@ button { font: inherit; cursor: pointer; }
 @media (min-width: 900px) { .so-desk { display: inline; } }
 .login { max-width: 380px; margin: 12vh auto 0; padding: 0 20px; }
 @media (min-width: 900px) { .duas > div > h2:first-child { margin-top: 0; } }
+.chat-layout { display: flex; flex-direction: column; }
+.chat-layout > section { order: -1; }
+.so-desk-bloco { display: none; }
+.so-mobile { display: inline-block; margin-bottom: 8px; }
+.msgs { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+.msg { border-radius: 12px; padding: 10px 12px; max-width: 94%; }
+.msg.user { align-self: flex-end; background: var(--verde-esc); }
+.msg.model { align-self: flex-start; background: var(--sup2); }
+.md h4 { font-size: 14px; margin: 14px 0 4px; color: var(--verde); }
+.md h4:first-child { margin-top: 0; }
+.md ul { padding-left: 18px; margin: 4px 0 8px; }
+.md p { margin: 0 0 8px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (min-width: 900px) {
+  .chat-layout { display: grid; grid-template-columns: 300px 1fr; gap: 24px; align-items: start; }
+  .chat-layout > section { order: 0; }
+  .so-desk-bloco { display: block; }
+  .so-mobile { display: none; }
+}

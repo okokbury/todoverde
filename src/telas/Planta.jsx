@@ -64,8 +64,9 @@ export default function Planta({ id }) {
             {p.peso_trim_g && <span>Trim <b>{p.peso_trim_g} g</b></span>}
             {p.peso_seco_g && <span>Seco <b>{p.peso_seco_g} g</b></span>}
           </div>
-          <div className="campos" style={{ marginTop: 16 }}>
+          <div className="campos" style={{ marginTop: 16, gap: 10 }}>
             <a className="btn" href={`#/registrar?planta=${p.id}`} style={{ textAlign: 'center' }}>Registrar</a>
+            <a className="btn sec2" href={`#/chat?planta=${p.id}`} style={{ textAlign: 'center' }}>Perguntar à IA</a>
             {prox && <button className="btn sec2" onClick={() => setAvancar(true)}>Avançar para {prox.nome.toLowerCase()}</button>}
           </div>
         </div>

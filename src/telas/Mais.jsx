@@ -42,7 +42,7 @@ export default function Mais({ secao }) {
           <button key={k} className={`chip ${amb === k ? 'on' : ''}`} aria-pressed={amb === k} onClick={() => mudaAmb(k)}>{n}</button>)}
       </div>
       <h2>Em breve</h2>
-      <p className="sec">Chat IA, extrações, calculadoras, calendário, ambiente, IPM e histórico de ciclos chegam nas próximas fases.</p>
+      <p className="sec">Extrações, calculadoras, calendário, ambiente, IPM e histórico de ciclos chegam nas próximas fases.</p>
       <button className="btn sec2 cheio" style={{ marginTop: 24 }} onClick={() => sb.auth.signOut()}>Sair</button>
     </>
   )
